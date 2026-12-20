@@ -29,4 +29,4 @@ python3 src/main.py
 
 ## Author
 
-Nikhil
+Nikhil Mali
